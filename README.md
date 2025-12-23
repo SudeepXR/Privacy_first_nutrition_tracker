@@ -1,8 +1,3 @@
-
-# Project Title
-
-A brief description of what this project does and who it's for
-
 # DTL — Nutrition Assistant
 
 Lightweight nutrition analysis app with a Flask backend and a Next.js frontend.
