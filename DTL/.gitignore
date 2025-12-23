@@ -1,0 +1,103 @@
+# .gitignore for DTL project
+# Covers: Python backend, Next.js frontend, editors/IDE, OS files, build artifacts, secrets
+
+# Byte-compiled / cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+venv.bak/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.egg
+
+# Python tooling
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Databases
+*.sqlite3
+*.db
+*.sqlite
+
+# Node / frontend
+node_modules/
+**/node_modules/
+frontend/node_modules/
+.next/
+**/.next/
+out/
+build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Vercel / deployment
+.vercel/
+.now/
+
+# Environment / secrets
+.env
+.env.*
+.env.local
+.env.production.local
+.env.development.local
+.env.test.local
+*.pem
+*.key
+
+# IDEs / editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.code-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coverage and profiling
+coverage/
+*.cover
+profile_default/
+
+# Misc
+*.orig
+
+
+
+
+# Allow tracking lockfiles
+# (Do not ignore pnpm-lock.yaml / package-lock.json / yarn.lock by default)
+# If you want to ignore them, add the corresponding entries below
+# pnpm-lock.yaml
+# package-lock.json
+# yarn.lock
